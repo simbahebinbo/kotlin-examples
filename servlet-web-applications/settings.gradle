@@ -1,1 +1,9 @@
 rootProject.name = 'servlet-web-applications'
+
+dependencyResolutionManagement {
+    versionCatalogs {
+        libs {
+            from(files('../gradle/libs.versions.toml'))
+        }
+    }
+}

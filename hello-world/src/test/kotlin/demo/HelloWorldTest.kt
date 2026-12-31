@@ -1,7 +1,7 @@
-package demo 
+package demo
 
 import kotlin.test.assertEquals
-import org.junit.Test
+import org.junit.jupiter.api.Test
 
 class HelloWorldTest {
     @Test fun testGetGreeting() {
